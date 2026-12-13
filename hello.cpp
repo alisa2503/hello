@@ -2,5 +2,6 @@
 
 int main() {
     std::cout << "Hello from Git, final!" << std::endl;
-    return 0;
+    std::cout << "Привіт від Git!" << std::endl;
+    return 0; // success
 }
